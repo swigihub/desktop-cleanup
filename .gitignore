@@ -1,0 +1,23 @@
+# 构建产物
+bin/
+obj/
+dist/
+*.binlog
+
+# 运行时产物与日志
+diag.txt
+crash.log
+*.log
+
+# 编辑器 / 工具
+.vs/
+.vscode/
+*.user
+*.suo
+
+# 本项目的工作区数据（记忆、会话、缓存），不入库
+.workbuddy/
+
+# 图标构建中间产物
+icon-build/extracted/
+icon-build/now/
